@@ -1,0 +1,12 @@
+{
+  "name": "seo-aio-geo-skill",
+  "owner": { "name": "rajwinderpal82-boop" },
+  "plugins": [
+    {
+      "name": "seo-aio-geo",
+      "source": "./",
+      "description": "Rank your website in Google, AI Overviews and AI answers with Claude: setup, fixes, content, schema, AI crawlers and honest backlinks.",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "seo-aio-geo",
+  "version": "0.1.0",
+  "description": "Rank a website in Google, AI Overviews and AI answers (ChatGPT, Perplexity, Gemini, Claude) with Claude, for beginners and advanced users, with safe-change guardrails.",
+  "author": { "name": "rajwinderpal82-boop" },
+  "repository": "https://github.com/rajwinderpal82-boop/seo-aio-geo-skill",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "aio", "ai-overviews", "google-analytics", "search-console", "skill"]
+}
